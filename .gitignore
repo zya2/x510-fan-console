@@ -1,0 +1,11 @@
+# Proprietary Allied Telesis files must never be committed
+*.rel
+*.gui
+*.sqfs
+original/
+work/
+tree/
+mod-tree*/
+verify-tree*/
+__pycache__/
+*.pyc
